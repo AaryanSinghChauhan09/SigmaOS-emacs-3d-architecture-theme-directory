@@ -4,7 +4,7 @@ Emacs 3D architecture theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-architecture-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
